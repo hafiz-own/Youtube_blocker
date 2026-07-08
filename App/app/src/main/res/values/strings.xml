@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">YouTube Limiter</string>
+    <string name="accessibility_service_description">Tracks time spent on YouTube to enforce your daily limit.</string>
+</resources>
