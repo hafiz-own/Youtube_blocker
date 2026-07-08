@@ -67,3 +67,6 @@ test-results/
 # OS specific
 .DS_Store
 Thumbs.db
+
+HOW_IT_WORKS.md
+YouTube-Limiter-SPEC.md
