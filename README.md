@@ -23,6 +23,10 @@ When the active session exceeds the configured daily limit, the application trig
 1. **Global Interruption:** `performGlobalAction(GLOBAL_ACTION_HOME)` immediately forces YouTube to the background.
 2. **Persistent Overlay:** A `SYSTEM_ALERT_WINDOW` constructed with Jetpack Compose captures the display context using `TYPE_APPLICATION_OVERLAY`. The overlay captures touch focus and explicitly handles system navigation gestures, enforcing timeout acknowledgment.
 
+## Samsung Architecture Challenges
+
+Samsung's One UI utilizes aggressive battery management that routinely kills background services. This application is specifically engineered to survive and self-heal from these OS-level terminations. For a detailed breakdown of the technical workarounds implemented to bypass Samsung's restrictions (including zero-allocation garbage collection and stateless persistence), please read [SAMSUNG_ARCHITECTURE_CHALLENGES.md](SAMSUNG_ARCHITECTURE_CHALLENGES.md).
+
 ## Technologies Used
 
 * **Kotlin:** Primary language for Android framework interaction.
